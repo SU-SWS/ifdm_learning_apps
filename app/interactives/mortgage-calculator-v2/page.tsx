@@ -5,6 +5,7 @@ import ThemeToggle from "@/app/lib/theme-toggle";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/app/ui/components/tabs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/app/ui/components/card";
 import InfoPopover from "@/app/ui/components/popover";
+import { Button } from "@/app/ui/components/button";
 
 /* ── Limits & ranges  ───────────────────────── */
 const MONTHLY_PAYMENT_MIN = 1;
@@ -1444,13 +1445,15 @@ export default function MortgageCalculator() {
             </TabsContent>
 
             <div className="flex">
-              <button
+              <Button
                 type="button"
+                variant="lagunita"
+                size="field"
+                className="font-medium px-8"
                 onClick={handleReset}
-                className="inline-flex items-center justify-center rounded-md font-bold ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 px-4 py-2 h-[55px] whitespace-normal bg-navy border-2 border-navy cursor-pointer hover:bg-white hover:border-2 hover:border-lagunita hover:text-[var(--color-teal)] text-white w-full md:w-auto"
               >
                 Reset
-              </button>
+              </Button>
             </div>
           </Tabs>
         </div>

@@ -5,7 +5,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/app/ui/components/ca
 import { Button } from "@/app/ui/components/button"
 import { Input } from "@/app/ui/components/input"
 import { Label } from "@/app/ui/components/label"
-import { RotateCcw } from "lucide-react"
 import { FaAngleDown } from "react-icons/fa6";
 import ThemeToggle from "@/app/lib/theme-toggle";
 import { validateAllFields } from "./lib/validation";
@@ -609,9 +608,9 @@ export default function SavingsCalculator() {
                   onClick={handleReset}
                   variant="lagunita"
                   size="field"
-                  className="whitespace-normal cursor-pointer flex flex-row items-center gap-2 font-medium px-8"
+                  className="whitespace-normal cursor-pointer font-medium px-8"
                 >
-                  Reset <RotateCcw className="h-4 w-4" aria-hidden="true" />
+                  Reset
                 </Button>
               </div>
             </CardContent>
