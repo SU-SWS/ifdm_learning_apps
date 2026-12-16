@@ -607,7 +607,7 @@ export function RefinanceCalculator() {
                 onClick={resetCurrent}
                 disabled={!currentHasInput}
                 variant="outline"
-                className="h-auto w-auto shrink-0 cursor-pointer bg-white px-4 font-medium text-lagunita hover:bg-lagunita hover:text-white"
+                className="h-auto w-auto shrink-0 cursor-pointer bg-white px-8 font-medium text-lagunita hover:bg-lagunita hover:text-white"
               >
                 Reset
               </Button>
@@ -619,7 +619,7 @@ export function RefinanceCalculator() {
               disabled={!refiHasInput}
               variant="lagunita"
               size="field"
-              className="w-auto shrink-0 px-4"
+              className="font-medium w-auto shrink-0 px-8"
             >
               Reset
             </Button>
@@ -842,7 +842,7 @@ function CurrentBalanceForm(
           onClick={props.onReset}
           disabled={props.resetDisabled}
           variant="outline"
-          className="h-auto w-auto shrink-0 cursor-pointer bg-transparent text-lagunita hover:bg-lagunita hover:text-white dark:text-lagunita-light dark:hover:text-white font-medium px-4"
+          className="h-auto w-auto shrink-0 cursor-pointer bg-transparent text-lagunita hover:bg-lagunita hover:text-white dark:text-lagunita-light dark:hover:text-white font-medium px-8"
         >
           Reset
         </Button>

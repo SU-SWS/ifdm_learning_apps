@@ -494,7 +494,7 @@ export default function CompoundInterestCalculator() {
                 type="button"
                 variant="lagunita"
                 size="field"
-                className="mt-4 px-3"
+                className="font-medium mt-4 px-8"
                 onClick={reset}
               >
                 Reset
